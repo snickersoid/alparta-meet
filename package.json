@@ -1,0 +1,1 @@
+{"name":"alparta-meet","version":"1.0.0","private":true,"main":"src/server.js","scripts":{"start":"node src/server.js","test":"node test/smoke.js"},"dependencies":{"@fastify/cors":"^8.5.0","@fastify/rate-limit":"^8.1.1","better-sqlite3":"^12.11.1","fastify":"^4.29.1","nodemailer":"^10.6.2"}}

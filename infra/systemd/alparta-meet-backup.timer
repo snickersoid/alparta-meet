@@ -1,0 +1,7 @@
+[Unit]
+Description=ALPARTA Meet: daily database backup at 03:40
+[Timer]
+OnCalendar=*-*-* 03:40:00
+Persistent=true
+[Install]
+WantedBy=timers.target

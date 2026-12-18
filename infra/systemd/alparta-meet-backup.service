@@ -1,0 +1,7 @@
+[Unit]
+Description=ALPARTA Meet: database backup
+[Service]
+Type=oneshot
+EnvironmentFile=-/opt/alparta-meet/.env
+ExecStart=/opt/alparta-meet/infra/scripts/backup-db.sh
+Nice=10
