@@ -20,4 +20,4 @@ On first start the admin credentials are written to `ADMIN_FILE` (default `data/
 
 ## License
 
-All rights reserved, see [LICENSE](LICENSE).
+MIT License - see [LICENSE](LICENSE).
