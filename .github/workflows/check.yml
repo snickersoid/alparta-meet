@@ -1,0 +1,26 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install backend dependencies
+        run: npm ci
+      - name: Check backend syntax
+        run: git ls-files 'src/*.js' 'test/*.js' | xargs -n1 node --check
+      - name: Build the frontend
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build
